@@ -1,0 +1,1 @@
+Offline study planner for subjects, assignments, exams and revision.
