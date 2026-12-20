@@ -1,0 +1,1 @@
+Initial release. Organise subjects, assignments, exams, revision topics and study sessions. Includes local reminders, progress summaries, themes and JSON backup/restore.
