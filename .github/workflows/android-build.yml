@@ -1,4 +1,4 @@
-name: Build STUDYFLOW APK
+name: Build STUDYFLOW APKs
 
 on:
   workflow_dispatch:
@@ -35,13 +35,15 @@ jobs:
         with:
           gradle-version: "8.9"
 
-      - name: Build debug APK
+      - name: Build debug and release variants
         working-directory: studyflow-new
-        run: gradle assembleDebug
+        run: gradle assembleDebug assembleRelease
 
-      - name: Upload APK
+      - name: Upload APKs
         uses: actions/upload-artifact@v4
         with:
-          name: STUDYFLOW-debug
-          path: studyflow-new/app/build/outputs/apk/debug/app-debug.apk
+          name: STUDYFLOW-APKs
+          path: |
+            studyflow-new/app/build/outputs/apk/debug/app-debug.apk
+            studyflow-new/app/build/outputs/apk/release/app-release-unsigned.apk
           if-no-files-found: error
