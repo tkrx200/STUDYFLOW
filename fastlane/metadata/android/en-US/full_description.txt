@@ -1,0 +1,16 @@
+STUDYFLOW helps you organise your schoolwork in one place, with an offline-first design.
+
+FEATURES
+• Organise subjects and keep notes.
+• Track assignments, due dates and priorities.
+• Create exams and organise revision topics.
+• Plan study sessions with a weekly schedule.
+• Review study progress and session history.
+• Receive optional on-device reminders.
+• Export and restore your data using a JSON backup.
+• Choose light, dark or system theme, with glass or solid surfaces.
+
+PRIVACY
+Your study information is stored locally on your device. STUDYFLOW does not require an account. Reminders are handled on your device. Exported backups are files you control.
+
+STUDYFLOW is open source under the Apache License 2.0.
